@@ -1,0 +1,6 @@
+python3 capture.py --garden test --session sun03 --stage young --light sun \
+  --side right --dist 1.0 --height 0.4 --tilt 0 --delay 5
+  
+
+
+cut -d, -f1,13-17 ~/coffee_data/raw/test/sun03/log.csv | awk 'NR%8==1' | head -12
